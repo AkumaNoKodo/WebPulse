@@ -26,7 +26,7 @@ COPY templates ./templates
 RUN tailwindcss -i ./static/input.css -o ./static/output.css --minify
 
 # Rust build ────────────────────────────────────────────────────────────────
-FROM rust:1.98.1@sha256:462a9af3c54fb4718850d3c602fc0e54452c20b1c12a4e4080fdb001d4b9acbf AS builder
+FROM rust:1.100.0@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS builder
 
 WORKDIR /build
 
